@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prisma triunghiulară regulată ABCA'B'C' - 3D</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      height: 100dvh;
+      box-sizing: border-box;
+      padding: 10px;
+      overflow: hidden;
+      -webkit-user-select: none;
+      user-select: none;
+    }
+    svg {
+      display: block;
+      width: 100%;
+      max-width: 900px;
+      flex: 0 1 580px;
+      min-height: 0;
+      touch-action: none;
+      background: #1e293b;
+      border-radius: 12px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+      cursor: grab;
+    }
+    svg:active {
+      cursor: grabbing;
+    }
+    svg * {
+      pointer-events: none;
+    }
+    line {
+      vector-effect: non-scaling-stroke;
+    }
+    circle, text {
+      fill: #f8fafc;
+    }
+    text {
+      font: bold 20px system-ui, sans-serif;
+    }
+    .info {
+      margin-top: 12px;
+      font-size: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 16px;
+      justify-content: center;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .dot {
+      width: 12px;
+      height: 4px;
+      border-radius: 2px;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+  <svg id="scene" viewBox="-290 -290 580 580" role="img" aria-label="Prisma triunghiulară regulată ABCA'B'C'">
+    <g id="edges">
+      <line data-a="C" data-b="Cp" x1="92.7" y1="7.2" x2="98.9" y2="-156.4" stroke="#94a3b8" stroke-width="2" />
+      <line data-a="B" data-b="C" x1="-228.0" y1="92.6" x2="92.7" y2="7.2" stroke="#94a3b8" stroke-width="2" />
+      <line data-a="G" data-b="P" x1="0.0" y1="89.7" x2="105.6" y2="58.4" stroke="#a855f7" stroke-width="2" stroke-dasharray="4 4" />
+      <line data-a="Bp" data-b="Cp" x1="-246.2" y1="-94.7" x2="98.9" y2="-156.4" stroke="#cbd5e1" stroke-width="2" />
+      <line data-a="C" data-b="A" x1="92.7" y1="7.2" x2="141.6" y2="201.2" stroke="#94a3b8" stroke-width="2" />
+      <line data-a="Ap" data-b="C" x1="155.2" y1="-14.2" x2="92.7" y2="7.2" stroke="#38bdf8" stroke-width="3.5" />
+      <line data-a="A" data-b="M" x1="141.6" y1="201.2" x2="-54.8" y2="46.5" stroke="#f59e0b" stroke-width="2" stroke-dasharray="6 5" />
+      <line data-a="B" data-b="Bp" x1="-228.0" y1="92.6" x2="-246.2" y2="-94.7" stroke="#94a3b8" stroke-width="2" />
+      <line data-a="Cp" data-b="Ap" x1="98.9" y1="-156.4" x2="155.2" y2="-14.2" stroke="#cbd5e1" stroke-width="2" />
+      <line data-a="D" data-b="P" x1="150.4" y1="62.1" x2="105.6" y2="58.4" stroke="#22c55e" stroke-width="3.5" />
+      <line data-a="A" data-b="B" x1="141.6" y1="201.2" x2="-228.0" y2="92.6" stroke="#94a3b8" stroke-width="2" />
+      <line data-a="D" data-b="G" x1="150.4" y1="62.1" x2="0.0" y2="89.7" stroke="#ef4444" stroke-width="3.5" />
+      <line data-a="Ap" data-b="Bp" x1="155.2" y1="-14.2" x2="-246.2" y2="-94.7" stroke="#cbd5e1" stroke-width="2" />
+      <line data-a="A" data-b="Ap" x1="141.6" y1="201.2" x2="155.2" y2="-14.2" stroke="#94a3b8" stroke-width="2" />
+    </g>
+    <g id="points">
+      <g data-p="C" transform="translate(92.7 7.2)"><circle r="6" /><text x="11" y="-8">C</text></g>
+      <g data-p="Cp" transform="translate(98.9 -156.4)"><circle r="6" /><text x="11" y="-8">C'</text></g>
+      <g data-p="M" transform="translate(-54.8 46.5)"><circle r="6" /><text x="11" y="-8">M</text></g>
+      <g data-p="P" transform="translate(105.6 58.4)"><circle r="6" /><text x="11" y="-8">P</text></g>
+      <g data-p="G" transform="translate(0.0 89.7)"><circle r="6" /><text x="11" y="-8">G</text></g>
+      <g data-p="B" transform="translate(-228.0 92.6)"><circle r="6" /><text x="11" y="-8">B</text></g>
+      <g data-p="Bp" transform="translate(-246.2 -94.7)"><circle r="6" /><text x="11" y="-8">B'</text></g>
+      <g data-p="A" transform="translate(141.6 201.2)"><circle r="6" /><text x="11" y="-8">A</text></g>
+      <g data-p="D" transform="translate(150.4 62.1)"><circle r="6" /><text x="11" y="-8">D</text></g>
+      <g data-p="Ap" transform="translate(155.2 -14.2)"><circle r="6" /><text x="11" y="-8">A'</text></g>
+    </g>
+  </svg>
+  <div class="info">
+    <span id="hint">Imagine fixă · pentru rotire, deschide pagina în browser</span>
+    <span class="badge"><span class="dot" style="background:#ef4444"></span>DG</span>
+    <span class="badge"><span class="dot" style="background:#38bdf8"></span>A'C</span>
+    <span class="badge"><span class="dot" style="background:#22c55e"></span>DP ∥ A'C</span>
+    <span class="badge"><span class="dot" style="background:#f59e0b"></span>AM (mediana)</span>
+  </div>
+
+  <script>
+    const svg = document.getElementById("scene");
+    const edgeLayer = document.getElementById("edges");
+    const pointLayer = document.getElementById("points");
+    document.getElementById("hint").textContent =
+      "Trage cu degetul sau mouse-ul pentru rotire · Două degete sau rotiță pentru zoom";
+
+    const hBase = 6 * Math.sqrt(3);
+    const front = (2 / 3) * hBase;
+    const back = -(1 / 3) * hBase;
+    // [x, y, z]; baza e la y = 0, iar figura se rotește în jurul lui y = 3
+    const points = {
+      A: [0, 0, front], B: [-6, 0, back], C: [6, 0, back],
+      Ap: [0, 6, front], Bp: [-6, 6, back], Cp: [6, 6, back],
+      M: [0, 0, back], G: [0, 0, 0], D: [0, 4, front],
+      P: [4, 0, front + (2 / 3) * (back - front)], // AP = 2/3 din AC
+    };
+
+    const edges = [...edgeLayer.children].map((el) => ({ el, a: el.dataset.a, b: el.dataset.b }));
+    const nodes = [...pointLayer.children].map((el) => ({
+      el, key: el.dataset.p, dot: el.querySelector("circle"), text: el.querySelector("text"),
+    }));
+
+    let rotY = -0.55;
+    let rotX = 0.42;
+    let scale = 34;
+    const pointers = new Map();
+
+    function project([x, y, z]) {
+      const cosY = Math.cos(rotY), sinY = Math.sin(rotY);
+      const cosX = Math.cos(rotX), sinX = Math.sin(rotX);
+      const x1 = x * cosY - z * sinY;
+      const z1 = x * sinY + z * cosY;
+      const y2 = (y - 3) * cosX - z1 * sinX;
+      const z2 = (y - 3) * sinX + z1 * cosX;
+      const k = (scale * 32) / (32 - z2);
+      return { x: x1 * k, y: -y2 * k, z: z2 };
+    }
+
+    function draw() {
+      const proj = {};
+      for (const key in points) proj[key] = project(points[key]);
+
+      // Ce e mai în spate se desenează primul
+      const depth = (e) => proj[e.a].z + proj[e.b].z;
+      edges.sort((e1, e2) => depth(e1) - depth(e2));
+      for (const { el, a, b } of edges) {
+        el.setAttribute("x1", proj[a].x);
+        el.setAttribute("y1", proj[a].y);
+        el.setAttribute("x2", proj[b].x);
+        el.setAttribute("y2", proj[b].y);
+        edgeLayer.appendChild(el);
+      }
+      nodes.sort((n1, n2) => proj[n1.key].z - proj[n2.key].z);
+      for (const { el, key } of nodes) {
+        el.setAttribute("transform", `translate(${proj[key].x} ${proj[key].y})`);
+        pointLayer.appendChild(el);
+      }
+    }
+
+    // Literele și punctele rămân la fel de mari pe orice ecran
+    function resize() {
+      const box = svg.getBoundingClientRect();
+      const px = 580 / Math.max(1, Math.min(box.width, box.height));
+      for (const { dot, text } of nodes) {
+        dot.setAttribute("r", 4.2 * px);
+        text.setAttribute("x", 8 * px);
+        text.setAttribute("y", -6 * px);
+        text.style.fontSize = 14 * px + "px";
+      }
+    }
+
+    function setScale(value) {
+      scale = Math.max(16, Math.min(65, value));
+    }
+
+    function pinchDistance() {
+      const [p, q] = [...pointers.values()];
+      return Math.hypot(p.x - q.x, p.y - q.y);
+    }
+
+    svg.addEventListener("pointerdown", (e) => {
+      if (pointers.size >= 2) return;
+      svg.setPointerCapture(e.pointerId);
+      pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    });
+    for (const type of ["pointerup", "pointercancel", "lostpointercapture"]) {
+      svg.addEventListener(type, (e) => pointers.delete(e.pointerId));
+    }
+    svg.addEventListener("pointermove", (e) => {
+      const last = pointers.get(e.pointerId);
+      if (!last) return;
+      const current = { x: e.clientX, y: e.clientY };
+      if (pointers.size === 2) {
+        const before = pinchDistance();
+        pointers.set(e.pointerId, current);
+        if (before > 0) setScale((scale * pinchDistance()) / before);
+      } else {
+        rotY += (current.x - last.x) * 0.008;
+        rotX = Math.max(-1.45, Math.min(1.45, rotX + (current.y - last.y) * 0.008));
+        pointers.set(e.pointerId, current);
+      }
+      draw();
+    });
+    svg.addEventListener("wheel", (e) => {
+      e.preventDefault();
+      setScale(scale - e.deltaY * 0.02);
+      draw();
+    }, { passive: false });
+
+    window.addEventListener("resize", resize);
+    resize();
+    draw();
+  </script>
+</body>
+</html>
